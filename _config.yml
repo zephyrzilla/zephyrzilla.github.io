@@ -1,6 +1,6 @@
 title: "Surajit"
 description: "Notes on ML, systems, and engineering craft."
-url: "https://yourusername.github.io"
+url: "https://zephyrzilla.github.io"
 baseurl: ""   # keep empty for user/org sites
 permalink: /:categories/:year/:month/:day/:slug/
 timezone: Asia/Kolkata
