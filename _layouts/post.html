@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<article class="post">
+  <h1 class="post-title">{{ page.title }}</h1>
+  <div class="post-meta">
+    <time datetime="{{ page.date | date_to_xmlschema }}">
+      {{ page.date | date: "%B %d, %Y" }}
+    </time>
+    {% if page.tags and page.tags.size > 0 %}
+      •
+      {% for t in page.tags %}
+        <a class="tag" href="/tags#{{ t | slugify }}">#{{ t }}</a>
+      {% endfor %}
+    {% endif %}
+  </div>
+  <div class="post-content">
+    {{ content }}
+  </div>
+</article>
+

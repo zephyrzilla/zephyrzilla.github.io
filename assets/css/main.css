@@ -1,0 +1,40 @@
+:root{
+  --bg: #fff;
+  --fg: #111;
+  --muted: #666;
+  --link: #0b66c3;
+  --border: #eee;
+  --maxw: 760px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1115; --fg:#eaeaea; --muted:#a0a0a0; --link:#63a4ff; --border:#1b1e25; }
+}
+*{ box-sizing:border-box }
+html,body{ margin:0; padding:0; background:var(--bg); color:var(--fg); font-family:ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif; line-height:1.7 }
+a{ color:var(--link); text-decoration:none }
+a:hover{ text-decoration:underline }
+.container{ max-width:var(--maxw); margin:0 auto; padding:0 1rem }
+.site-header{ border-bottom:1px solid var(--border); position:sticky; top:0; background:var(--bg); backdrop-filter:saturate(180%) blur(8px) }
+.nav{ display:flex; align-items:center; justify-content:space-between; height:56px }
+.brand{ font-weight:800; letter-spacing:0.2px }
+.nav-links{ list-style:none; display:flex; gap:1rem; margin:0; padding:0 }
+.site-main{ padding:2rem 0 }
+.site-footer{ border-top:1px solid var(--border); padding:2rem 0; margin-top:3rem }
+.footer-grid{ display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap }
+.muted{ color:var(--muted) }
+
+.page-title, .post-title{ font-size:2rem; line-height:1.2; margin:0 0 0.5rem }
+.lede{ color:var(--muted); margin-top:-0.5rem; margin-bottom:1rem }
+.post-list{ list-style:none; padding:0 }
+.post-list li{ margin:0.5rem 0 }
+.post-date{ color:var(--muted); font-variant-numeric: tabular-nums; margin-right:.5rem }
+.post-meta{ color:var(--muted); margin:0.25rem 0 1.25rem }
+.post-content img{ max-width:100%; height:auto }
+.tag{ font-size:0.9em; margin-left:.4rem; opacity:.8 }
+.more{ display:inline-block; margin-top:1rem }
+
+/* Code */
+pre, code{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Liberation Mono", Consolas, monospace; }
+pre{ padding:1rem; border:1px solid var(--border); border-radius:8px; overflow:auto }
+code{ background:rgba(127,127,127,.08); padding:0.15em 0.35em; border-radius:6px }
+

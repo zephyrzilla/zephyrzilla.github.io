@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<h1 class="page-title">{{ page.title }}</h1>
+<p class="lede">Latest posts</p>
+<ul class="post-list">
+  {% for post in site.posts limit:12 %}
+    <li>
+      <span class="post-date">{{ post.date | date: "%Y-%m-%d" }}</span>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      {% if post.tags and post.tags.size > 0 %}
+        <span class="tags">
+          {% for t in post.tags %}
+            <a class="tag" href="/tags#{{ t | slugify }}">#{{ t }}</a>
+          {% endfor %}
+        </span>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>
+<a class="more" href="/posts">All posts →</a>
+

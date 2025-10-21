@@ -1,0 +1,33 @@
+title: "Surajit"
+description: "Notes on ML, systems, and engineering craft."
+url: "https://yourusername.github.io"
+baseurl: ""   # keep empty for user/org sites
+permalink: /:categories/:year/:month/:day/:slug/
+timezone: Asia/Kolkata
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+# Navigation
+nav:
+  - { title: "Home",  url: "/" }
+  - { title: "Posts", url: "/posts" }
+  - { title: "Tags",  url: "/tags" }
+  - { title: "About", url: "/about" }
+
+# Defaults for layouts
+defaults:
+  - scope: { path: "" }
+    values: { layout: "page" }
+  - scope: { path: "", type: "posts" }
+    values: { layout: "post" }
+
+# Feed options (jekyll-feed)
+feed:
+  path: feed.xml
+
+# Sitemap options (jekyll-sitemap uses site.url)
+
